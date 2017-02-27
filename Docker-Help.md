@@ -1,5 +1,11 @@
 ***Most*** of the commands need to be known are inside `containers.sh`
 
+### Docker DNS issue
+
+Does deploying back-end result in an issue? Let the docker container share your DNS configuration
+
+`$ ./telenor_wifi_docker_dns_fix.sh`
+
 ### Remove having to perform sudo for every docker command
 `$ sudo groupadd docker` (Does not matter if the group is already added)
 
