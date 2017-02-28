@@ -20,7 +20,7 @@ When something critical happens during a task, such as you need to rethink somet
 
 ### When done developing a task
 
-Start a review and move task to "In Review"
+Click the task and move it to "In Review" for all projects it is part of
 
 ### When code review is finished
 
