@@ -1,0 +1,6 @@
+- All code is written
+- Code is linted and correct
+- Build is passing
+- Code is reviewed
+- Merged to master
+- Integrationtest on core repo works
