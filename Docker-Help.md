@@ -9,7 +9,7 @@ Does deploying back-end result in an issue? Let the docker container share your 
 ### Remove having to perform sudo for every docker command
 `$ sudo groupadd docker` (Does not matter if the group is already added)
 
-`$ sudo gpasswd -a student docker` (Add yourself to the docker group)
+`$ sudo gpasswd -a $USER docker` (Add yourself to the docker group)
 
 `$ sudo service docker restart` (Restart service)
 
